@@ -193,7 +193,7 @@ export default function CouponDetailPage({
         if (msg.includes("user rejected") || msg.includes("user denied")) {
           errorMessage = "Transaction was cancelled in your wallet.";
         } else if (msg.includes("insufficient funds") || msg.includes("exceeds the balance") || msg.includes("insufficient balance") || msg.includes("purchase failed")) {
-          errorMessage = "Purchase failed. Please ensure you have enough USDC and native tokens for gas.";
+          errorMessage = "Purchase failed. Please ensure you have enough USDC.";
         } else if (msg.includes("connector not found")) {
           errorMessage = "Wallet connector not found. Please refresh or reconnect.";
         }
